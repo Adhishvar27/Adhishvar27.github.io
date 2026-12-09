@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adhishvar N — Software Developer</title>
+  <meta name="description" content="Adhishvar N — Software developer (C#/.NET, Java, JavaScript, SQL) who ships features end to end. Open to backend, full-stack and product roles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>
+    try { if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0d10'/><path d='M7 24 L16 7 L25 24 M11 17 H21' stroke='%235b7cff' stroke-width='3' fill='none'/></svg>" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__log" id="loaderLog"></div>
+      <div class="loader__bar"><span id="loaderBar"></span></div>
+    </div>
+  </div>
+
+  <div class="cursor" id="cursor"><span></span></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" data-magnetic>AN<span>.</span></a>
+    <nav class="nav__links">
+      <a href="#about">About</a>
+      <a href="#work">Experience</a>
+      <a href="#stack">Stack</a>
+      <a href="#projects">Projects</a>
+    </nav>
+    <div class="nav__right">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch light/dark theme">
+        <span class="moon">☾</span><span class="sun">☀</span>
+      </button>
+      <a href="#contact" class="btn btn--small" data-magnetic>Let's talk</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas id="frame" class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__hud mono" aria-hidden="true">
+        <div><i class="dot dot--ok"></i> SYSTEM&nbsp;ONLINE</div>
+        <div id="hudMembers">NODES 0</div>
+        <div>OPEN BUGS <b class="accent">0</b></div>
+      </div>
+      <div class="hero__content">
+        <p class="eyebrow mono reveal-up">// Chennai, India — open to new domains &amp; hard problems</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Adhishvar</span></span>
+          <span class="line"><span>builds <em>software</em></span></span>
+          <span class="line"><span>that <span class="steel">holds up.</span></span></span>
+        </h1>
+        <p class="hero__sub reveal-up">
+          Software developer who ships features end to end — from desktop apps and SQL tuning
+          to physics engines in the browser. C#/.NET by day, Java &amp; JavaScript whenever needed.
+          I like hard bugs, fast UIs and learning new domains quickly.
+        </p>
+        <div class="hero__cta reveal-up">
+          <a href="#work" class="btn" data-magnetic>See my work <span class="arrow">→</span></a>
+          <a href="assets/Adhishvar_N_Resume.pdf" class="btn btn--ghost" download data-magnetic>Download résumé</a>
+        </div>
+      </div>
+      <div class="hero__scroll mono" aria-hidden="true"><span></span>scroll</div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>C#</span><i>✦</i><span>.NET</span><i>✦</i><span>Java</span><i>✦</i><span>JavaScript</span><i>✦</i><span>React</span><i>✦</i><span>Node.js</span><i>✦</i><span>Spring Boot</span><i>✦</i><span>SQL Server</span><i>✦</i><span>MongoDB</span><i>✦</i><span>Python</span><i>✦</i><span>WPF</span><i>✦</i><span>NUnit</span><i>✦</i>
+        <span>C#</span><i>✦</i><span>.NET</span><i>✦</i><span>Java</span><i>✦</i><span>JavaScript</span><i>✦</i><span>React</span><i>✦</i><span>Node.js</span><i>✦</i><span>Spring Boot</span><i>✦</i><span>SQL Server</span><i>✦</i><span>MongoDB</span><i>✦</i><span>Python</span><i>✦</i><span>WPF</span><i>✦</i><span>NUnit</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section__label mono reveal-up"><span>01</span> About <i>SEC A–A</i></div>
+      <div class="about">
+        <h2 class="about__lead reveal-words">
+          From trainee to Junior Developer in eight months — by shipping features end to end and
+          chasing crashes nobody else wanted to touch.
+        </h2>
+        <div class="about__body reveal-up">
+          <p>Right now I build a large C#/WPF desktop application for structural engineers — model comparison,
+            automated validation, data import, and keeping it stable under messy real-world data. The domain is
+            engineering; the skills carry anywhere: debugging, performance, testing and clean architecture.</p>
+          <p>Outside work I build games and video tools in the browser. I pick up new domains fast, and
+            I'm looking for the next one.</p>
+        </div>
+      </div>
+      <div class="open reveal-up">
+        <span class="mono open__label">Open to →</span>
+        <div class="chips">
+          <span>Backend</span><span>Full-stack</span><span>Desktop apps</span><span>Product engineering</span><span>Any domain with hard problems</span>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat reveal-up"><b data-count="300">0</b><span>+</span><p>commits in 2026</p></div>
+        <div class="stat reveal-up"><b data-count="500">0</b><span>+</span><p>failing tests resolved</p></div>
+        <div class="stat reveal-up"><b data-count="40">0</b><span>+</span><p>crashes fixed</p></div>
+        <div class="stat reveal-up"><b data-count="8">0</b><span>mo</span><p>trainee → junior</p></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="work">
+      <div class="section__label mono reveal-up"><span>02</span> Experience <i>BUILD LOG</i></div>
+      <div class="timeline" id="timeline">
+        <div class="timeline__rail"><span id="railFill"></span></div>
+
+        <article class="job reveal-up">
+          <div class="job__node"></div>
+          <div class="job__meta mono">
+            <span>Dec 2025 — Present</span>
+            <span>Chennai, India</span>
+          </div>
+          <div class="job__card" data-tilt>
+            <div class="job__head">
+              <h3>RGS Construction Technology</h3>
+              <span class="badge mono">▲ promoted</span>
+            </div>
+            <div class="job__roles mono">
+              <div><b>Junior .NET Developer</b><span>Aug 2026 – Present</span></div>
+              <div><b>.NET Developer (Trainee)</b><span>Dec 2025 – Jul 2026</span></div>
+            </div>
+            <ul class="job__list">
+              <li>Develop features for a <strong>BIM structural steel desktop app</strong> in C# &amp; WPF — 300+ commits in 2026.</li>
+              <li>Built <strong>model comparison &amp; audit trail</strong> end to end: change calculation, unit conversion, PDF export and DB performance tuning.</li>
+              <li>Delivered an <strong>automated design validation</strong> workflow — clash, bolt and connection checks with batch refresh, progress tracking and report export.</li>
+              <li>Built <strong>IFC import</strong>: import validation, a reference model view and an object explorer.</li>
+              <li>Fixed <strong>40+ crashes</strong> across file import, rendering, UI and multi-threaded code.</li>
+              <li>Built UI regression tests &amp; screen-recording automation; resolved <strong>500+ failing sanity tests</strong>.</li>
+              <li>Added unit tests, kept CI green, and refactored legacy modules into decoupled services.</li>
+              <li>Used AI coding assistants (Claude) to speed up debugging, code understanding and feature work.</li>
+            </ul>
+            <div class="tags mono"><span>C#</span><span>WPF</span><span>MVVM</span><span>SQL Server</span><span>xBIM</span><span>ODA</span><span>NUnit</span><span>Jenkins</span></div>
+          </div>
+        </article>
+
+        <article class="job reveal-up">
+          <div class="job__node"></div>
+          <div class="job__meta mono">
+            <span>Aug 2025 — Nov 2025</span>
+            <span>Chennai, India</span>
+          </div>
+          <div class="job__card" data-tilt>
+            <div class="job__head"><h3>Manovate Technologies</h3></div>
+            <div class="job__roles mono"><div><b>Java Developer (Trainee)</b></div></div>
+            <ul class="job__list">
+              <li>Developed backend features for an <strong>HRMS web application</strong> during a structured training program.</li>
+            </ul>
+            <div class="tags mono"><span>Java</span><span>Spring Boot</span><span>MySQL</span></div>
+          </div>
+        </article>
+
+        <article class="job reveal-up">
+          <div class="job__node"></div>
+          <div class="job__meta mono">
+            <span>Jan 2025</span>
+            <span>Internship</span>
+          </div>
+          <div class="job__card" data-tilt>
+            <div class="job__head"><h3>DLK Development</h3></div>
+            <div class="job__roles mono"><div><b>Software Development Intern</b></div></div>
+            <ul class="job__list">
+              <li>Built the booking interface, booking &amp; payment logic, and admin tools for an <strong>online movie ticketing app</strong>.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section" id="stack">
+      <div class="section__label mono reveal-up"><span>03</span> Stack <i>Adhishvar.cs</i></div>
+      <div class="stack">
+        <div class="code reveal-up" id="code">
+          <div class="code__bar mono"><i></i><i></i><i></i><span>Adhishvar.cs</span></div>
+<pre class="mono"><code><span class="ln"><k>public sealed class</k> <t>Adhishvar</t> : <t>Developer</t>, <t>IProblemSolver</t></span>
+<span class="ln">{</span>
+<span class="ln">    <k>public</k> <t>string</t>[] Languages =&gt; [<s>"C#"</s>, <s>"Java"</s>, <s>"SQL"</s>, <s>"JavaScript"</s>, <s>"Python"</s>, <s>"C"</s>];</span>
+<span class="ln">    <k>public</k> <t>string</t>[] Frameworks =&gt; [<s>"WPF"</s>, <s>".NET"</s>, <s>"MVVM"</s>, <s>"LINQ"</s>, <s>"Spring Boot"</s>, <s>"React"</s>, <s>"Node.js"</s>];</span>
+<span class="ln">    <k>public</k> <t>string</t>[] Databases  =&gt; [<s>"MS SQL Server"</s>, <s>"MySQL"</s>, <s>"MongoDB"</s>];</span>
+<span class="ln">    <k>public</k> <t>string</t>[] Tooling    =&gt; [<s>"Visual Studio"</s>, <s>"Git"</s>, <s>"NUnit"</s>, <s>"Jenkins"</s>, <s>"Claude"</s>];</span>
+<span class="ln">    <k>public</k> <t>string</t>[] Domains    =&gt; [<s>"BIM / 3D"</s>, <s>"HRMS"</s>, <s>"Ticketing"</s>, <s>"Games"</s>, <s>"Your next one"</s>];</span>
+<span class="ln"> </span>
+<span class="ln">    <c>// what I'm actually good at</c></span>
+<span class="ln">    <k>public</k> <t>Task</t>&lt;<t>Fix</t>&gt; DebugAsync(<t>Crash</t> crash) =&gt;</span>
+<span class="ln">        RootCause(crash).Then(Optimize).Then(WriteTest);</span>
+<span class="ln">}</span><span class="caret"></span></code></pre>
+        </div>
+        <div class="skills">
+          <div class="skill reveal-up"><h4 class="mono">Languages</h4><div class="chips"><span>C#</span><span>Java</span><span>SQL</span><span>JavaScript</span><span>Python</span><span>C</span></div></div>
+          <div class="skill reveal-up"><h4 class="mono">Frameworks &amp; Libraries</h4><div class="chips"><span>WPF</span><span>.NET Framework</span><span>MVVM</span><span>LINQ</span><span>Spring Boot</span><span>React</span><span>Node.js</span><span>HTML5 Canvas</span><span>Web Audio API</span></div></div>
+          <div class="skill reveal-up"><h4 class="mono">Databases</h4><div class="chips"><span>MS SQL Server</span><span>MySQL</span><span>MongoDB</span></div></div>
+          <div class="skill reveal-up"><h4 class="mono">Core strengths</h4><div class="chips"><span>Root-cause analysis</span><span>Performance</span><span>Testing &amp; CI</span><span>OOP</span><span>DSA</span><span>SDLC</span></div></div>
+          <div class="skill reveal-up"><h4 class="mono">Domain experience</h4><div class="chips"><span>BIM / IFC (xBIM, ODA)</span><span>3D rendering</span><span>HR systems</span><span>Booking &amp; payments</span><span>Game physics</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section__label mono reveal-up"><span>04</span> Projects <i>SIDE QUESTS</i></div>
+      <div class="projects">
+        <article class="project reveal-up" data-tilt>
+          <div class="project__visual">
+            <canvas id="arena"></canvas>
+            <span class="project__live mono"><i class="dot dot--live"></i> LIVE SIM — click to drop a fighter</span>
+          </div>
+          <div class="project__body">
+            <div class="project__top mono"><span>Personal project</span><span>JS · Canvas · Web Audio</span></div>
+            <h3>Clashagon</h3>
+            <p class="project__tag">Physics battle simulator &amp; YouTube Shorts pipeline</p>
+            <ul>
+              <li>Browser battle game with <strong>18 fighters</strong> on a custom 2D physics engine.</li>
+              <li>Balanced by simulating all <strong>153 matchups</strong>, narrowing win rates to ~32–68%.</li>
+              <li>One-click vertical recording, auto-generated captions and procedural audio for Shorts.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project reveal-up" data-tilt>
+          <div class="project__visual project__visual--pixel">
+            <canvas id="pixel"></canvas>
+            <span class="project__live mono"><i class="dot dot--live"></i> RENDERING</span>
+          </div>
+          <div class="project__body">
+            <div class="project__top mono"><span>Personal project</span><span>Web app · Video</span></div>
+            <h3>Pixel Pulse Studio</h3>
+            <p class="project__tag">Pixel-art video factory</p>
+            <ul>
+              <li>Generates pixel-art <strong>YouTube Shorts</strong> and long-form videos.</li>
+              <li>Ships with auto thumbnails and a ready-to-post <strong>posting kit</strong>.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section--tight" id="education">
+      <div class="section__label mono reveal-up"><span>05</span> Education <i>FOUNDATION</i></div>
+      <div class="edu">
+        <div class="edu__item reveal-up">
+          <div class="mono edu__date">Aug 2021 — Apr 2024</div>
+          <h3>B.E. Computer Engineering</h3>
+          <p>S.A. Engineering College, Chennai</p>
+          <div class="edu__gpa"><b data-count="8.2" data-decimals="1">0</b><span>/10 CGPA</span></div>
+        </div>
+        <div class="edu__item reveal-up">
+          <div class="mono edu__date">Certifications · 2022</div>
+          <h3>MEAN Stack Full Stack Development</h3>
+          <p>Beeja Academy</p>
+          <h3 class="mt">Python with MongoDB</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <p class="mono eyebrow reveal-up">// 06 — contact</p>
+      <h2 class="contact__title reveal-words">Got a hard problem? Let's talk.</h2>
+      <div class="contact__actions reveal-up">
+        <a href="mailto:adhishvar.46@gmail.com" class="contact__mail" data-magnetic>adhishvar.46@gmail.com</a>
+        <button class="btn btn--ghost btn--small mono" id="copyMail" type="button">copy</button>
+      </div>
+      <div class="contact__links mono reveal-up">
+        <a href="https://linkedin.com/in/adhishvar-n-26208330a" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/Adhishvar27" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="assets/Adhishvar_N_Resume.pdf" download>Résumé ↓</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> Adhishvar N</span>
+    <span>Chennai · <span id="clock">--:--</span> IST</span>
+    <span>Hand-built — no frameworks</span>
+  </footer>
+
+  <div class="toast mono" id="toast">Copied to clipboard ✓</div>
+
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
